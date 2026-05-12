@@ -1,0 +1,36 @@
+{
+    "name": "Logbook App",
+    "short_name": "Logbook",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#f5f5dc",
+    "theme_color": "#cda545",
+    "icons": [
+        {
+            "src": "./logos/logo-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "./logos/logo-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "screenshots/home.png",
+            "sizes": "736x519",
+            "type": "image/png",
+            "form_factor": "wide",
+            "label": "Mini Logbook on Desktop"
+        },
+        {
+            "src": "screenshots/home.png",
+            "sizes": "736x519",
+            "type": "image/png",
+            "form_factor": "narrow",
+            "label": "Mini Logbook on mobile"
+        }
+    ]
+}
