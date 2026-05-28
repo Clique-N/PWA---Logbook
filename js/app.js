@@ -15,7 +15,11 @@ window.addEventListener("beforeinstallprompt", (e) =>{
 })
 
 installButton.addEventListener("click", () => {
-    if(!deferredPrompt) return;
+    
+    if(!deferredPrompt) {
+        alert ("O recurso de instalação não está disponível neste navegador."); 
+        return;
+    } 
 
     deferredPrompt.prompt();
     deferredPrompt.userChoice.then((choice) => {

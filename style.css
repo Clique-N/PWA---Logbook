@@ -98,7 +98,7 @@ button:hover{
 }
 
 .buttonDel:hover{
-    background-color: cda545;
+    background-color: #cda545;
     color: black;
     border-color: beige;
 }
@@ -123,6 +123,7 @@ li{
 }
 
 .app__button{
+    display: none;
     background-color: beige;
     border-color: black;
     border-style: double;

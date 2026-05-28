@@ -44,6 +44,11 @@ function addNewActivity (event) {
     const description = descriptionInput.value.trim();
     const date = dateInput.value;
 
+    if (!title || !description || !date) {
+        alert("Por favor, preencha todos os campos.");
+        return;
+    }
+
     const newActivity = {title, description, date};
 
     activities.push(newActivity);
